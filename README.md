@@ -30,7 +30,7 @@ I build around AWS, containers, and CI/CD, with a focus on automation.
 
 | Project | What it is |
 | --- | --- |
-| **Certi-Tracker** _(in progress)_ | Study center for certification prep, built with React, FastAPI and PostgreSQL — runs on Docker Compose, with an isolated environment for end-to-end tests |
+| [**Certi-Tracker**](https://github.com/Phylip28/Certi-Tracker) _(in progress)_ | Containerized three-tier app (Nginx, FastAPI, PostgreSQL) on Docker Compose — health checks, automated database migrations, and an isolated, disposable environment for end-to-end tests |
 | **MLOps Fraud Detection** _(thesis)_ | Real-time fraud detection on an event-driven microservice architecture, using stream learning — Python, Docker, AWS |
 | **Customer Churn MVP** _(hackathon)_ | Cloud-hosted MVP serving an ML model through a FastAPI middleware, with validation scripts and isolated environments |
 
