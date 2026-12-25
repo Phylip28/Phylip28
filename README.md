@@ -1,51 +1,48 @@
-<div align="center">
-  <h1>Hi, I'm Felipe</h1>
+# Hi, I'm Juan Felipe Rendon Herrera 👋
 
-  <img src="./assets/cat-meme-wave-emoji.gif" width="80px"/>
+### DevOps Engineer | AWS · Docker · Linux | CI/CD — GitHub Actions | Medellín, CO
 
-  <h3>DevOps Engineer | Systems Engineering</h3>
+I build around AWS, containers, and CI/CD, with a focus on automation.
 
-  <p>🎯 Open to <b>DevOps / Cloud</b> roles</p>
-</div>
-
----
-
-### 🛠️ What I Work With
-
-| Area | Tools |
-| :--- | :--- |
-| ☁️ **Cloud** | <img src="./assets/aws-badge.svg" alt="AWS"/> |
-| 📦 **Containers** | <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/> |
-| 🔁 **Automation** | <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/> |
-| 🐍 **Backend** | <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/> |
-| 🧩 **Low-code** | <img src="https://img.shields.io/badge/Appian-2322F0?style=for-the-badge&logo=appian&logoColor=white" alt="Appian"/> |
+- 🎓 Systems Engineering (in progress) — Universidad Católica Luis Amigó
+- 🎯 Open to **DevOps / Cloud** roles
+- 📫 [LinkedIn](https://www.linkedin.com/in/juan-rendon-devops/) · [Email](mailto:felipe28769@gmail.com) · [Discord](https://discord.com/users/phylip28)
 
 ---
 
-### 💼 Experience
+## 🛠️ Core Stack
 
-**Accenture** · Professional Intern  
-Building a library of reusable business workflows in Appian.
+**Cloud & DevOps**
+
+<img src="./assets/aws-badge.svg" alt="AWS"/> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white" alt="Bash"/>
+
+**Backend**
+
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+
+**Low-code**
+
+<img src="https://img.shields.io/badge/Appian-2322F0?logo=appian&logoColor=white" alt="Appian"/>
 
 ---
 
-### 📜 Certifications
+## 📌 Featured Projects
 
-- ✅ **AWS Certified Cloud Practitioner**
-- ⏳ **AWS Certified Solutions Architect – Associate** _(in progress)_
+| Project | What it is |
+| --- | --- |
+| **Certi-Tracker** _(in progress)_ | Study center for certification prep, built with React, FastAPI and PostgreSQL — runs on Docker Compose, with an isolated environment for end-to-end tests |
+| **MLOps Fraud Detection** _(thesis)_ | Real-time fraud detection on an event-driven microservice architecture, using stream learning — Python, Docker, AWS |
+| **Customer Churn MVP** _(hackathon)_ | Cloud-hosted MVP serving an ML model through a FastAPI middleware, with validation scripts and isolated environments |
 
 ---
 
-### 📫 Connect with Me
+## 💼 Experience
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/juan-rendon-devops/" target="_blank">
-    <img src="./assets/linkedin-badge.svg" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:felipe28769@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://discord.com/users/phylip28" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-  </a>
-</div>
+- **Accenture** — Professional Intern, reusable business workflows in Appian
+
+---
+
+## 📜 Certifications
+
+- **AWS Certified Cloud Practitioner**
+- **AWS Certified Solutions Architect – Associate** _(in progress)_
