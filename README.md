@@ -20,6 +20,10 @@ I build around AWS, containers, and CI/CD, with a focus on automation.
 
 <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 
+**Frontend & Testing**
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React"/> <img src="./assets/playwright-badge.svg" alt="Playwright"/>
+
 **Low-code**
 
 <img src="https://img.shields.io/badge/Appian-2322F0?logo=appian&logoColor=white" alt="Appian"/>
